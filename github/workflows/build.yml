@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Unzip project
         run: unzip -o open_assistant_android.zip
-      - name: Set up JDK 17
+      - name: Setup JDK 17
         uses: actions/setup-java@v4
         with:
           java-version: '17'
